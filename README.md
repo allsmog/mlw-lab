@@ -1,4 +1,6 @@
-# mlw-lab — Stuxnet Analysis (school project)
+# Stuxnet Malware Analysis Lab
+
+[![License MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A reproducible lab for studying Stuxnet across four axes:
 
